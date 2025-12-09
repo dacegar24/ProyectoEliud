@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descargar App Android</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* CAMBIO: Puse 100vh para que ocupe toda la pantalla y centre bien */
+            height: 100vh; 
+            margin: 0;
+        }
+        .card {
+            background: white;
+            padding: 40px; /* Aumenté un poco el relleno para que se vea mejor */
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 350px;
+        }
+        h1 { color: #333; font-size: 24px; margin-bottom: 10px; }
+        p { color: #666; margin-bottom: 25px; }
+        
+        /* AQUÍ ESTÁ EL CAMBIO DEL TAMAÑO */
+        .qr-code {
+            width: 150px; /* <--- ESTO CONTROLA EL TAMAÑO */
+            height: auto; /* Mantiene la proporción cuadrada */
+            border: 2px solid #eee;
+            padding: 10px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 15px 0;
+            background-color: #6200EE;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+        .btn:hover { background-color: #3700b3; }
+        .footer { margin-top: 20px; font-size: 12px; color: #999; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>📲 Descarga tu App</h1>
+        <p>Escanea el código o pulsa el botón para instalar.</p>
+
+        <img src="qr.png" 
+             alt="Código QR" 
+             class="qr-code">
+
+        <a href="miapp.apk" class="btn">⬇ Descargar APK</a>
+
+        <div class="footer">
+            Versión 1.0 - Local Server<br>
+            IP: 192.168.0.106
+        </div>
+    </div>
+
+</body>
+</html>
